@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# 本地大文件 / 日志
+*.log
+*.tmp
